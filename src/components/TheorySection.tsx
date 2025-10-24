@@ -84,28 +84,28 @@ const TheorySection = () => {
                         <AccordionTrigger className="text-lg">
                           <div className="flex items-center gap-3">
                             <Layers className="w-5 h-5 text-primary" />
-                            <span>Tập trung tư bản (Concentration)</span>
+                            <span>Tích tụ tư bản (Concentration)</span>
                           </div>
                         </AccordionTrigger>
                         <AccordionContent className="space-y-3 pt-4">
                           <p className="text-muted-foreground">
-                            Quá trình mở rộng quy mô tư bản của một doanh nghiệp thông qua việc 
-                            tích lũy giá trị thặng dư.
+                            Quá trình một nhà tư bản tái đầu tư lợi nhuận (giá trị thặng dư) để mở rộng sản xuất —
+                            vốn của doanh nghiệp ngày càng lớn.
                           </p>
                           <div className="bg-primary/10 p-4 rounded-lg">
-                            <p className="text-sm font-semibold mb-2">Ví dụ SmartGo:</p>
+                            <p className="text-sm font-semibold mb-2">Ví dụ:</p>
                             <p className="text-sm text-muted-foreground">
-                              Tái đầu tư lợi nhuận vào công nghệ AI, mở rộng đội ngũ từ 50 → 5000 nhân viên.
+                              VinFast tái đầu tư lợi nhuận mở rộng từ ô tô điện sang pin và trạm sạc.
                             </p>
                           </div>
                         </AccordionContent>
                       </AccordionItem>
-
+  
                       <AccordionItem value="centralization">
                         <AccordionTrigger className="text-lg">
                           <div className="flex items-center gap-3">
                             <Merge className="w-5 h-5 text-secondary" />
-                            <span>Tích tụ tư bản (Centralization)</span>
+                            <span>Tập trung tư bản (Centralization)</span>
                           </div>
                         </AccordionTrigger>
                         <AccordionContent className="space-y-3 pt-4">
@@ -117,6 +117,9 @@ const TheorySection = () => {
                             <p className="text-sm font-semibold mb-2">Ví dụ SmartGo:</p>
                             <p className="text-sm text-muted-foreground">
                               Mua lại 7 startup nhỏ về giao hàng và thanh toán, loại bỏ đối thủ cạnh tranh.
+                            </p>
+                            <p className="text-sm text-muted-foreground mt-2">
+                              (Tương tự: Grab mua lại Uber Đông Nam Á — tập trung thị phần về một bên.)
                             </p>
                           </div>
                         </AccordionContent>
