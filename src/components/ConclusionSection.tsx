@@ -162,17 +162,31 @@ const ConclusionSection = () => {
                       {
                         title: "Vietnam Tech Startup Report 2023",
                         author: "Topica Founder Institute & Vietnam Silicon Valley",
+                        href: "https://nic.gov.vn/img/wpuploads/2023/04/VIE_Vietnam-Innovation-Tech-Investment-Report-2023_final.pdf"
                       },
-                      { title: "Digital Economy in Vietnam", author: "World Bank (2023)" },
-                      { title: "Southeast Asia Tech Investment Report", author: "Cento Ventures (2023)" },
+                      { 
+                        title: "Digital Economy in Vietnam", 
+                        author: "World Bank (2023)",
+                        href: "https://hcma.vn/en/Pages/chi-tiet-tin.aspx?ItemID=1049#:~:text=Vietnam%20has%20the%20fastest%20growing,%25%20of%20GDP%2C%20this%20year."
+                      },
+                      { 
+                        title: "Southeast Asia Tech Investment Report", 
+                        author: "Cento Ventures (2023)",
+                        href: "https://cento.vc/reports/southeast-asia-tech-investment-2024/"
+                      },
                     ].map((report, idx) => (
                       <div key={idx} className="glass p-4 rounded-lg">
                         <p className="font-semibold mb-1">{report.title}</p>
                         <p className="text-sm text-muted-foreground mb-2">{report.author}</p>
-                        <Button variant="link" className="h-auto p-0 text-xs text-primary">
+                        <a
+                          href={report.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center text-xs text-primary hover:text-primary/80 transition-colors"
+                        >
                           <ExternalLink className="w-3 h-3 mr-1" />
                           Xem báo cáo
-                        </Button>
+                        </a>
                       </div>
                     ))}
                   </AccordionContent>
@@ -257,9 +271,7 @@ const ConclusionSection = () => {
                 <Badge variant="outline">Startup Việt Nam</Badge>
                 <Badge variant="outline">Độc quyền</Badge>
               </div>
-              <p className="text-xs text-muted-foreground">
-                Website được tạo bằng React, TypeScript, Tailwind CSS và Framer Motion
-              </p>
+              
             </CardContent>
           </Card>
         </motion.div>
