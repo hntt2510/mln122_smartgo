@@ -26,7 +26,7 @@ const Index = () => {
         <div className="container mx-auto max-w-3xl">
           <div className="mb-8 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-2">Kiểm tra hiểu biết</h2>
-            <p className="text-lg text-muted-foreground">5 câu hỏi trắc nghiệm về lý thuyết và tình huống SmartGo</p>
+            <p className="text-lg text-muted-foreground">10 câu hỏi trắc nghiệm về lý thuyết và tình huống SmartGo</p>
           </div>
           {/* QuizApp component */}
           <React.Suspense fallback={<div className="min-h-[300px] flex items-center justify-center text-gray-400">Đang tải quiz...</div>}>
